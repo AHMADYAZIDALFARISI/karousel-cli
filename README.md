@@ -1,10 +1,13 @@
 # karousel-cli
 
+[![CI](https://github.com/AHMADYAZIDALFARISI/karousel-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/AHMADYAZIDALFARISI/karousel-cli/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
 Turn a Markdown file into **1080×1350 Instagram carousel PNGs**, rendered
 100% offline with Pillow. No browser, no paid API, no account.
 
 ```bash
-pip install karousel-cli
+pip install git+https://github.com/AHMADYAZIDALFARISI/karousel-cli.git
 karousel examples/sample.md -o out/
 # out/slide_01.png … out/slide_04.png (1080x1350, RGB)
 ```
@@ -38,10 +41,14 @@ runs, including CI and low-spec machines.
 
 ## Installation
 
+Currently distributed from source (not yet published on PyPI):
+
 ```bash
-pip install karousel-cli
-# or from source:
+git clone https://github.com/AHMADYAZIDALFARISI/karousel-cli.git
+cd karousel-cli
 pip install .
+# or directly via git:
+pip install git+https://github.com/AHMADYAZIDALFARISI/karousel-cli.git
 ```
 
 Fonts (one-time, free, SIL OFL):
